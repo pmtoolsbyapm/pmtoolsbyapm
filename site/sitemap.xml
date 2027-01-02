@@ -4,7 +4,7 @@
   <!-- English pages -->
   <url>
     <loc>https://www.pmtoolsbyapm.com/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/resources.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -39,24 +39,24 @@
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/article-silence.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/article-audit.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/article-float.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
 
   <!-- Spanish pages -->
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/articulos.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -76,7 +76,7 @@
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/recursos.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -91,17 +91,17 @@
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/articulo-silencio.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/articulo-auditoria.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.pmtoolsbyapm.com/es/articulo-holgura.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
 
@@ -117,9 +117,79 @@
   </url>
   <url><loc>https://www.pmtoolsbyapm.com/starter-kit.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.pmtoolsbyapm.com/es/kit-inicial.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://www.pmtoolsbyapm.com/services.html</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
-<url><loc>https://www.pmtoolsbyapm.com/es/servicios.html</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.pmtoolsbyapm.com/services.html</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.pmtoolsbyapm.com/es/servicios.html</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.pmtoolsbyapm.com/forecast-check.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.pmtoolsbyapm.com/es/revisar-prevision.html</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.pmtoolsbyapm.com/risk.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/inspection-test-plan-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/concrete-itp-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/variation-register-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/job-cost-tracker-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/construction-schedule-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/fidic-notice-checklist.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/daily-site-log-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/risk-register-template.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/es/plantilla-presupuesto-de-obra.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/es/plantilla-cronograma-de-obra.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/es/plantilla-bitacora-de-obra.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/es/plantilla-matriz-de-riesgos.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/schedule-checker.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.pmtoolsbyapm.com/es/verificador-cronograma.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
