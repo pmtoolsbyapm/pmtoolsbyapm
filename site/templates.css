@@ -1,0 +1,21 @@
+/* Template product pages and the template list on Resources */
+.tp-hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.tp-hero img{width:100%;height:auto;border-radius:14px;box-shadow:0 18px 50px rgba(43,31,92,.18);background:#fff}
+.tp-cta{margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.tp-note{margin-top:.9rem;font-size:.85rem;color:var(--muted,#536273)}
+.tp-crumb{font-size:.85rem;margin-bottom:1rem;color:var(--muted,#536273)}
+.tp-crumb a{color:#6842b8}
+.tp-text{max-width:72ch}
+.tp-text h2{margin:0 0 1rem;font-family:Archivo,sans-serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;color:#17212b}
+.tp-text h2:not(:first-child){margin-top:2.75rem}
+.tp-text p{margin:0 0 1rem;color:#40505f;line-height:1.7}
+.tp-text ul,.tp-text ol{margin:0 0 1rem;padding-left:1.25rem;color:#40505f;line-height:1.7}
+.tp-text li{margin-bottom:.5rem}
+.tp-text a:not(.btn){color:#6842b8;font-weight:600}
+.tp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;margin-top:2rem}
+.tp-card{display:block;background:#fff;border:1px solid #e3ddf5;border-radius:14px;padding:1.2rem 1.3rem;text-decoration:none;color:#17212b}
+.tp-card:hover{border-color:#6C4EE3}
+.tp-card b{display:block;font-family:Archivo,sans-serif;font-size:1.05rem;margin-bottom:.35rem}
+.tp-card span{display:block;color:#536273;font-size:.92rem;line-height:1.5}
+.tp-card em{display:block;margin-top:.7rem;font-style:normal;font-weight:600;color:#6842b8;font-size:.9rem}
+@media(max-width:860px){.tp-hero{grid-template-columns:1fr;gap:1.75rem}}
